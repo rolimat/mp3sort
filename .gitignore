@@ -8,3 +8,5 @@ docs/
 tests/fixtures/local/
 build/
 dist/
+# Added by code-review-graph
+.code-review-graph/
